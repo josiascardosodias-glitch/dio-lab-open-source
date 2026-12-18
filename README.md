@@ -9,4 +9,4 @@
 
 ## Minha participação
 
-Apenas a contribuição pedida pelo lab (veja o histórico de commits e o Pull Request aberto no repositório original).
+Apenas a contribuição pedida pelo lab: o Pull Request [#74079](https://github.com/digitalinnovationone/dio-lab-open-source/pull/74079) ("feat add josiascardosodias-glitch profile"), já aceito (merged) no repositório original.
